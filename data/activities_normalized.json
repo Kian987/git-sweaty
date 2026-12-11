@@ -19316,5 +19316,31 @@
     "start_date_local": "2026-12-09T07:08:44Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21294654206",
+    "moving_time": 10083.0,
+    "name": "C-M7W35",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-10T07:04:32Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 62404.7,
+    "elevation_gain": 282.0,
+    "id": "21296687995",
+    "moving_time": 7408.0,
+    "name": "183 - Visto che non c'\u00e8 internet \ud83c\udf10",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-10T11:12:22Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
