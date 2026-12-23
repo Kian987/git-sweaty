@@ -10499,6 +10499,13 @@
       "subtype": "WeightTraining",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 8,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -21108,6 +21115,15 @@
           "distance": 101074.0,
           "elevation_gain": 909.0,
           "moving_time": 13785.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21442914576"
+          ],
+          "count": 1,
+          "distance": 87678.0,
+          "elevation_gain": 737.0,
+          "moving_time": 13131.0
         }
       },
       "Run": {
@@ -22783,7 +22799,7 @@
       }
     }
   },
-  "generated_at": "2026-12-22T20:38:35.230918+00:00",
+  "generated_at": "2026-12-23T20:21:18.898934+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/79981412",
   "repo": "Kian987/git-sweaty",
